@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Aztro! 👋
 
-<!--
-**Aztro-904/Aztro-904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Computer Science • Astronomy • Coding**
 
-Here are some ideas to get you started:
+I'm a future software developer passionate about creating useful projects and continuously expanding my knowledge. My interests span software engineering, artificial intelligence, cybersecurity, systems programming, and space. I enjoy solving challenging problems, exploring new technologies, and understanding how complex systems work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Currently working on...
+
+* 💻 Building personal software and open-source projects.
+* 🧠 Learning AI, systems programming, and cybersecurity.
+* ⚙️ Improving my software engineering and problem-solving skills.
+* 📚 Exploring new technologies through hands-on projects.
+
+---
+
+## 🛠️ Technologies
+
+### Languages
+
+* Python
+* JavaScript
+* C++
+
+### Tools
+
+* Git
+* GitHub
+* Cursor
+* VS Code
+
+### Interests
+
+* Artificial Intelligence
+* Cybersecurity
+* Systems Programming
+* Space & Emerging Technologies
+
+
