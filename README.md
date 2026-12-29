@@ -20,7 +20,7 @@ I'm a future software developer passionate about creating useful projects and co
 ### Languages
 
 * Python
-* JavaScript
+* Rust
 * C++
 
 ### Tools
@@ -34,7 +34,6 @@ I'm a future software developer passionate about creating useful projects and co
 
 * Artificial Intelligence
 * Cybersecurity
-* Systems Programming
 * Space & Emerging Technologies
 
 
